@@ -35,7 +35,7 @@
 
 <div align="center">
 
-[![Download Latest APK](https://img.shields.io/badge/Download%20Lecue%20v1.8-7b2ff7?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
+[![Download Latest APK](https://img.shields.io/badge/Download%20Lecue%20v1.8-7b2ff7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amambatani/Lecue/releases/latest/download/lecue.apk)
 
 </div>
 
