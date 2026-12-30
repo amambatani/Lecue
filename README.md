@@ -17,17 +17,17 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/1.png" width="22%" alt="Lecue screenshot 1" />&nbsp;
-  <img src="assets/2.png" width="22%" alt="Lecue screenshot 2" />&nbsp;
-  <img src="assets/3.png" width="22%" alt="Lecue screenshot 3" />&nbsp;
-  <img src="assets/4.png" width="22%" alt="Lecue screenshot 4" />
+  <img src="assets/1.png" width="11%" alt="Lecue screenshot 1" />&nbsp;
+  <img src="assets/2.png" width="11%" alt="Lecue screenshot 2" />&nbsp;
+  <img src="assets/3.png" width="11%" alt="Lecue screenshot 3" />&nbsp;
+  <img src="assets/4.png" width="11%" alt="Lecue screenshot 4" />&nbsp;
+  <img src="assets/5.png" width="11%" alt="Lecue screenshot 5" />&nbsp;
+  <img src="assets/6.png" width="11%" alt="Lecue screenshot 6" />&nbsp;
+  <img src="assets/7.png" width="11%" alt="Lecue screenshot 7" />&nbsp;
+  <img src="assets/8.png" width="11%" alt="Lecue screenshot 8" />
 </p>
-<p align="center">
-  <img src="assets/5.png" width="22%" alt="Lecue screenshot 5" />&nbsp;
-  <img src="assets/6.png" width="22%" alt="Lecue screenshot 6" />&nbsp;
-  <img src="assets/7.png" width="22%" alt="Lecue screenshot 7" />&nbsp;
-  <img src="assets/8.png" width="22%" alt="Lecue screenshot 8" />
-</p>
+
+<p align="center"><sub>Click any screenshot to view full size.</sub></p>
 
 ---
 
